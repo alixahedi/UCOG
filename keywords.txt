@@ -1,0 +1,36 @@
+#######################################
+# Syntax Coloring Map for UCOG
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+uc1701_lcd_t	KEYWORD1
+uc1701_lcd_config_t	KEYWORD1
+uc1701_fa_font_t	KEYWORD1
+uc1701_bitmap_t	KEYWORD1
+uc1701_font_t	KEYWORD1
+ucog_t	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+uc1701_lcd_init	KEYWORD2
+uc1701_lcd_update	KEYWORD2
+uc1701_lcd_clear	KEYWORD2
+uc1701_lcd_draw_string	KEYWORD2
+uc1701_lcd_draw_string_fa	KEYWORD2
+uc1701_lcd_draw_string_fa_ex	KEYWORD2
+uc1701_lcd_draw_bitmap	KEYWORD2
+uc1701_lcd_draw_bitmap_scaled	KEYWORD2
+uc1701_port_arduino	KEYWORD2
+uc1701_port_avr	KEYWORD2
+uc1701_port_stm32_hal	KEYWORD2
+uc1701_lcd_config_defaults	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+UCOG_NAME	LITERAL1
+UCOG_VERSION	LITERAL1
+UC1701_OK	LITERAL1

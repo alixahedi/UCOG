@@ -1,0 +1,15 @@
+# Build / IDE
+*.o
+*.d
+*.elf
+*.map
+*.su
+*.cyclo
+.DS_Store
+Thumbs.db
+*.user
+*.bak
+.vscode/
+.idea/
+Debug/
+Release/
