@@ -316,4 +316,3 @@ Third-party glyph notices: [THIRD_PARTY.md](THIRD_PARTY.md).
 
 For questions or suggestions, feel free to reach out via email:  
 Alixahedi@gmail.com
-# UCOG
